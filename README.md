@@ -11,6 +11,7 @@
 | 成員 | `members.html`，在學成員的範本放在註解裡 |
 | 學生專題與論文 | `students.html`，複製一個 `<li>` |
 | 課程 | `teaching.html` |
+| 研究計畫 | `projects.html`，複製一個 `<li>` |
 | 研究介紹 | `research.html` |
 | 配色 | `assets/style.css` 最上方的 `:root` |
 
